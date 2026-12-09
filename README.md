@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hey, I'm Natpu Enean.
 
-<!--
-**NatpuEnean/NatpuEnean** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Turning curiosity into code, and ideas into experiences.*
 
-Here are some ideas to get you started:
+```js
+const natpu = {
+  role: "Developer & Creative Technologist",
+  interests: [
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "Cloud & Distributed Systems",
+    "UI/UX & Creative Development"
+  ],
+  philosophy: "Build things that make you curious.",
+  currently: "Learning, experimenting & shipping."
+};
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `~/about-me`
+
+I enjoy exploring the intersection of engineering, creativity, and technology.
+
+Sometimes I'm building web applications.  
+Sometimes experimenting with AI.  
+Sometimes obsessing over a tiny UI detail that nobody might notice.
+
+I'm here to build, break, learn, and build again.
+
+### `~/toolkit`
+
+**Languages** — Python · Java · JavaScript · TypeScript · C
+
+**Frontend** — React · HTML · CSS · Figma · Framer
+
+**Backend & Data** — Node.js · FastAPI · MongoDB · MySQL
+
+**Infrastructure** — AWS · Docker · Git · CI/CD
+
+**Exploring** — Machine Learning · System Design · Cloud Architecture
+
+### `~/current-state`
+
+- Building projects that solve real problems.
+- Exploring intelligent systems and AI-powered applications.
+- Experimenting with creative interfaces and new technologies.
+- Always looking for something interesting to build.
+
+---
+
+> "The best way to predict the future is to build it."
+
+**Status:** `ONLINE` · **Mindset:** `ALWAYS BUILDING`
